@@ -1,0 +1,93 @@
+body
+{
+    background-image:url(FONDO.jpg);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.formulario-container
+{
+   background-color: rgba(4, 85, 133, 0.384);
+   border: 2px solid rgba(0, 0, 0, 0);
+   border-radius: 10px;
+    padding: 30px;
+    width: 300px;
+    height: 250px;
+    margin: auto;
+    margin-top: 100px;
+    position: absolute;
+    top:0 ;
+    right: 52%;
+    z-index: 1;
+}
+.formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espacio entre los elementos */
+    align-items: center;
+}
+.formulario-login input, .formulario-login button {
+    width: 80%; /* Ajusta el ancho según tus necesidades */
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #383853;
+    border-radius: 15px;
+    background-color: #97979e;
+    color: blanchedalmond;
+    font-family: Arial, Helvetica, sans-serif;
+}
+h1
+{
+    color: rgb(0, 255, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    text-align:center ;
+}   
+.formulario-login input::placeholder
+{
+            color: blanchedalmond;
+        }
+#titulo-empresa
+{
+    color: rgb(0, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: xx-large;
+    text-align: center;
+    margin-top: 20px;
+}
+#bienvenida
+{
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: large;
+    text-align: center;
+    margin-top: 10px;
+    position: absolute;
+    top: 18%;
+    right: 58%;
+    z-index: 2;
+}
+#recuperacion-contraseña
+{
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: medium;
+    text-align: center;
+    margin-top: 10px;
+    position: absolute;
+    top: 70%;
+    right: 55%;
+}
+#crear-cuenta
+{
+    color: rgb(255, 255, 255);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: medium;
+    text-align: center;
+    margin-top: 10px;
+    position: absolute;
+    top: 67%;
+    right: 55%;
+}
+
